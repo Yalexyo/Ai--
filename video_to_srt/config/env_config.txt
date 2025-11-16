@@ -1,0 +1,26 @@
+# DashScope API配置 - 请替换为真实的API密钥
+DASHSCOPE_API_KEY=sk-fb02b49dcf5445ebada6d4ba70b1f8f1
+
+# 阿里云专用热词表配置 - 婴幼儿奶粉领域专用热词表
+DEFAULT_VOCAB_ID=vocab-baby33c2-ab5cb40922434e2aa796863c5140f9f1
+
+# 阿里云OSS配置 (云存储，用于大文件处理)
+OSS_ACCESS_KEY_ID=LTAI5tLuj6fvT5WUsHaV2Fzu
+OSS_ACCESS_KEY_SECRET=vaUcVWqhD4GJZcjLh1XZ3rW99LUopE
+OSS_ENDPOINT=https://oss-cn-shanghai.aliyuncs.com
+OSS_BUCKET_NAME=pi001
+OSS_UPLOAD_DIR=upload
+ENABLE_OSS=True
+
+# 视频处理配置
+VIDEO_MAX_SIZE_MB=500
+VIDEO_SPEECH_RECOGNITION_ENGINE=whisper
+VIDEO_PROCESSING_THREADS=4
+
+# 获取API密钥: https://dashscope.console.aliyun.com/
+
+# DeepSeek API配置 - 用于语义分析
+DEEPSEEK_API_KEY=sk-429136ce66924b5fb680c87cb2a89d00
+
+# OpenRouter API配置 - 用于Claude模型调用
+OPENROUTER_API_KEY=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

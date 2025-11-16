@@ -1,0 +1,19 @@
+# DeepSeek API配置 - 请替换为真实的API密钥
+DEEPSEEK_API_KEY=sk-429136ce66924b5fb680c87cb2a89d00
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-chat
+
+# 分析参数
+MAX_TOKENS=4000
+TEMPERATURE=0.3
+
+# 视频配置
+MIN_SEGMENT_DURATION=30
+MAX_SEGMENT_DURATION=120
+VIDEO_QUALITY=medium
+
+# 婴幼儿奶粉专业配置
+PRODUCT_KEYWORDS=启赋,蕴淳,蓝钻,HMO,A2奶源,OPN,母乳低聚糖,自愈力,水奶,转奶,断奶
+BRAND_KEYWORDS=惠氏,启赋,蕴淳,蓝钻
+
+# 获取API密钥: https://platform.deepseek.com/

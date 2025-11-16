@@ -1,0 +1,54 @@
+# slice_to_label - 环境变量配置文件
+# 复制此文件内容到项目根目录的 .env 文件中
+
+# ========== AI API配置 ==========
+
+# Deepseek配置
+DEEPSEEK_API_KEY=sk-429136ce66924b5fb680c87cb2a89d00
+
+# DashScope API密钥（用于Qwen-VL视觉分析）
+DASHSCOPE_API_KEY=sk-fb02b49dcf5445ebada6d4ba70b1f8f1
+
+# Google Gemini API密钥（用于Gemini 2.5 Pro视觉分析）
+# 获取地址: https://makersuite.google.com/app/apikey
+GOOGLE_AI_API_KEY=AIzaSyDhF4CT5W9n-2EtZ71ToiuByodmEzz89tU
+
+# OpenRouter API密钥（用于通过OpenRouter调用Gemini 2.5 Pro）
+# 获取地址: https://openrouter.ai/
+# 注意：优先使用OpenRouter API调用Gemini，Google API作为备用
+OPENROUTER_API_KEY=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
+
+# ========== 阿里云OSS配置 ==========
+OSS_ACCESS_KEY_ID=LTAI5tLuj6fvT5WUsHaV2Fzu
+OSS_ACCESS_KEY_SECRET=vaUcVWqhD4GJZcjLh1XZ3rW99LUopE
+OSS_BUCKET_NAME=pi001
+OSS_ENDPOINT=oss-cn-shanghai.aliyuncs.com
+OSS_UPLOAD_DIR=upload
+ENABLE_OSS=True
+
+# ========== 视频处理相关配置 ==========
+VIDEO_MAX_SIZE_MB=500
+VIDEO_SPEECH_RECOGNITION_ENGINE=whisper
+VIDEO_PROCESSING_THREADS=4
+
+# ========== slice_to_label 专用配置 ==========
+# 双层识别机制配置
+DUAL_STAGE_ENABLED=True
+BRAND_DETECTION_THRESHOLD=0.7
+VISUAL_ANALYSIS_CONFIDENCE=0.8
+
+# 模型选择配置
+# 主要视觉分析器：默认使用Gemini 2.5 Pro（基于反馈数据优化决策）
+PRIMARY_VISUAL_MODEL=gemini
+# 升级选项：直接使用Gemini作为默认模型（更高精度）
+USE_GEMINI_UPGRADE=true
+
+# 处理限制
+MAX_FILES_PER_BATCH=50
+MAX_VIDEO_DURATION_SECONDS=600
+MIN_VIDEO_DURATION_SECONDS=1
+
+# 输出配置
+OUTPUT_FORMAT=json
+SAVE_DETAILED_LOGS=True
+ENABLE_PROGRESS_REPORTING=True 
